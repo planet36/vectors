@@ -50,9 +50,9 @@ this file disagrees with either, assume `DESIGN.md` is right and this file is wh
 `COMMENT-STYLE.md` holds the prose rules for code comments, doc blocks, and commit messages
 here.  It governs how prose is written rather than what the code does, so an API change does not
 update it.  It is written to be copied into any repo, so it names nothing specific to this one.
-This import loads its rules into every session:
 
-@COMMENT-STYLE.md
+Before writing any prose, including code comments and chat replies, read @COMMENT-STYLE.md
+and follow its rules.
 
 ## Build & test
 
