@@ -1,4 +1,4 @@
-# CLAUDE.md
+# vectors
 
 ## What this is
 
