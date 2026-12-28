@@ -51,8 +51,8 @@ this file disagrees with either, assume `DESIGN.md` is right and this file is wh
 here.  It governs how prose is written rather than what the code does, so an API change does not
 update it.  It is written to be copied into any repo, so it names nothing specific to this one.
 
-Before writing any prose, including code comments and chat replies, read @COMMENT-STYLE.md
-and follow its rules.
+Before writing any prose, including code comments, commit messages, and chat replies, read
+@COMMENT-STYLE.md and follow its rules.
 
 ## Build & test
 
